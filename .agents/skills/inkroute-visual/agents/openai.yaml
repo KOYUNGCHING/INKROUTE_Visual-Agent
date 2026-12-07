@@ -1,0 +1,4 @@
+interface:
+  display_name: "INKROUTE Visual"
+  short_description: "Create consistent INKROUTE editorial visuals"
+  default_prompt: "Use $inkroute-visual to turn this note into an editable INKROUTE visual."
